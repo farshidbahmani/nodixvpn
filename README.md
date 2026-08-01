@@ -6,12 +6,12 @@ Community-powered VPN: **Connect** through peers abroad, or **Share** your conne
 
 Latest APK:
 
-**[Download NodixVPN v1.0.0](https://github.com/farshidbahmani/nodixvpn/releases/latest)**
+**[Download NodixVPN v1.0.1](https://github.com/farshidbahmani/nodixvpn/releases/latest)**
 
 Or browse all builds on the [Releases](https://github.com/farshidbahmani/nodixvpn/releases) page.
 
 ### Install
-1. Download `nodixvpn-1.0.0.apk`
+1. Download `nodixvpn-1.0.1.apk`
 2. Allow install from unknown sources if prompted
 3. Open the APK and install
 
